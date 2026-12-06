@@ -1,9 +1,8 @@
 # flutter_application_2
 
 A new Flutter project.
-
-![Login Screen](assets/Screen_Login.png)
-![Home Screen](assets/Screen_Home.png)
+<img src="assets/Screen_Login.png" alt="Login Screen" width="250" />
+<img src="assets/Screen_Home.png" alt="Home Screen" width="250" />
 
 This project is a starting point for a Flutter application.
 
