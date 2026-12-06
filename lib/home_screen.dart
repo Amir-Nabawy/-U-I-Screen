@@ -1,28 +1,12 @@
+
 import 'package:flutter/material.dart';
-
-void main() {
-  runApp(const Myapp());
-}
-
-class Myapp extends StatelessWidget {
-  const Myapp({super.key});
-  @override
-  Widget build(BuildContext context) {
-    return const MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: HomeScreen(),
-    );
-  }
-}
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
   @override
   Widget build(BuildContext context) {
     const mainColor = Color.fromARGB(255, 5, 150, 105);
-    const darkColor = Color.fromARGB(255, 6, 78, 59);
     const lightColor = Color.fromRGBO(209, 250, 229, 1);
-    const midColor = Color.fromARGB(255, 16, 185, 129);
     return Scaffold(
       backgroundColor: Color.fromRGBO(239, 253, 245, 1),
       body: SafeArea(
