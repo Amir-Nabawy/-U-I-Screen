@@ -2,8 +2,8 @@
 
 A new Flutter project.
 
-![alt text](assets\Screen_Login.png)
-![alt text](assets\Screen_Home.png)
+![Login Screen](assets/Screen_Login.png)
+![Home Screen](assets/Screen_Home.png)
 
 This project is a starting point for a Flutter application.
 
